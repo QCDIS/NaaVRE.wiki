@@ -32,8 +32,8 @@ git checkout <BRANCH_NAME>
 
 Go to the project folder and install nodejs dependencies :
 ```shell 
-npm install @types/node --save-dev
 npm install @mrblenny/react-flow-chart@"^0.0.14"
+npm install @types/node --save-dev
 npm install lerna
 npm install
 ```
