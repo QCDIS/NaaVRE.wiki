@@ -11,9 +11,9 @@ conda create --name jupyterlab
 conda activate jupyterlab
 ```
 
-Install jupyterlab and nodejs:
+Install requirements on conda:
 ```shell
-conda install jupyterlab nodejs
+conda install jupyterlab nodejs yarn 
 ```
 
 Clone project:
@@ -27,6 +27,10 @@ git branch <BRANCH_NAME>
 git checkout <BRANCH_NAME>
 ```
 
+Build Frontend:
+```shell
+npx lerna run build
+```
 
 Start a jupyterlab instance:
 ```shell
