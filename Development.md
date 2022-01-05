@@ -1,6 +1,9 @@
 # Getting started 
 
-Install Anaconda: (Install Instructions)[https://linuxize.com/post/how-to-install-anaconda-on-ubuntu-20-04/]
+Install Requirements: 
+
+Anaconda: (Install Instructions)[https://linuxize.com/post/how-to-install-anaconda-on-ubuntu-20-04/]
+Close the terminal and start a new one to activate conda.
 
 Clone project:
 ```shell
