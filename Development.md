@@ -28,12 +28,15 @@ git branch <BRANCH_NAME>
 git checkout <BRANCH_NAME>
 ```
 
-Go to the project folder and build the frontend:
+Go to the project folder and install nodejs dependencies :
 ```shell 
+npm install @types/node --save-dev
+npm install @mrblenny/react-flow-chart@"^0.0.14"
 npm install
 ```
-Go to the project folder and build the frontend:
+Build the frontend:
 ```shell
+npx lerna run build --scope @jupyter_vre/core
 npx lerna run build
 ```
 
