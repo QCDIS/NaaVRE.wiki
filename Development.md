@@ -36,3 +36,9 @@ Start a jupyterlab instance:
 ```shell
 (jupyterlab) 
 ```
+
+
+Build wheel file:
+```shell
+make release
+```
