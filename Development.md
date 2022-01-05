@@ -13,7 +13,7 @@ conda activate jupyterlab
 
 Install requirements on conda:
 ```shell
-conda install jupyterlab nodejs yarn lerna
+conda install jupyterlab nodejs yarn
 conda install -c conda-forge typescript 
 ```
 
@@ -32,6 +32,7 @@ Go to the project folder and install nodejs dependencies :
 ```shell 
 npm install @types/node --save-dev
 npm install @mrblenny/react-flow-chart@"^0.0.14"
+npm install lerna
 npm install
 ```
 Build the frontend:
