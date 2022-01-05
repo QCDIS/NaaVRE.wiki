@@ -7,13 +7,14 @@ Close the terminal and start a new one to activate conda.
 
 Create and activate conda environment:
 ```shell
-conda create --name jupyterlab
+conda create -n jupyterlab  python=3.9 
 conda activate jupyterlab
 ```
 
 Install requirements on conda:
 ```shell
-conda install jupyterlab nodejs yarn 
+conda install jupyterlab nodejs yarn
+conda install -c conda-forge typescript 
 ```
 
 Clone project:
@@ -27,14 +28,18 @@ git branch <BRANCH_NAME>
 git checkout <BRANCH_NAME>
 ```
 
-Build Frontend:
+Go to the project folder and build the frontend:
+```shell 
+npm install
+```
+Go to the project folder and build the frontend:
 ```shell
 npx lerna run build
 ```
 
 Start a jupyterlab instance:
 ```shell
-(jupyterlab) 
+jupyter lab --debug --watch
 ```
 
 
