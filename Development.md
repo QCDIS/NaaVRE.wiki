@@ -12,6 +12,9 @@ Create and checkout branch:
 git branch <BRANCH_NAME>
 git checkout <BRANCH_NAME>
 ```
-
-Activate conda environment:
+Create and activate conda environment:
+```shell
+conda create --name jupyterlab
+conda activate jupyterlab
+```
 
