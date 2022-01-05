@@ -18,3 +18,13 @@ conda create --name jupyterlab
 conda activate jupyterlab
 ```
 
+Start a jupyterlab instance:
+```shell
+(jupyterlab) 
+```
+
+Build Frontend:
+```
+npm install
+npm install react
+```
