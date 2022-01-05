@@ -22,9 +22,3 @@ Start a jupyterlab instance:
 ```shell
 (jupyterlab) 
 ```
-
-Build Frontend:
-```
-npm install
-npm install react
-```
