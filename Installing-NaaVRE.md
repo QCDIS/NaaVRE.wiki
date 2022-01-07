@@ -16,7 +16,16 @@ WARNING: version difference between client (1.23) and server (1.21) exceeds the 
 ### Helm
 ```shell
 helm version
+```
+Output:
+```shell
 version.BuildInfo{Version:"v3.7.0", GitCommit:"eeac83883cb4014fe60267ec6373570374ce770b", GitTreeState:"clean", GoVersion:"go1.16.8"}
 ```
+
+### Ingress
+The installation is tased with this ingress controller: https://artifacthub.io/packages/helm/okteto/nginx-ingress
+
+### Persistent Volumes
+The installation is tased with this persistent volume provisioner: https://kubernetes-sigs.github.io/nfs-subdir-external-provisioner/
 
 
