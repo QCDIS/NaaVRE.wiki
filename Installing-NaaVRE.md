@@ -1,6 +1,6 @@
 # Helm 
 
-## Preruquzates 
+## Prerequisites  
 
 ### k8s cluster 
 ```shell
@@ -28,4 +28,6 @@ The installation is tased with this ingress controller: https://artifacthub.io/p
 ### Persistent Volumes
 The installation is tased with this persistent volume provisioner: https://kubernetes-sigs.github.io/nfs-subdir-external-provisioner/
 
+## Helm Charts
 
+###
