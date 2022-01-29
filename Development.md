@@ -48,8 +48,12 @@ Start a jupyterlab instance:
 jupyter lab --debug --watch
 ```
 
+Build the extension 
+```
+jupyter lab build 
+```
 
-Build wheel file:
+Build wheel file for release:
 ```shell
 make release
 ```
