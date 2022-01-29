@@ -53,6 +53,12 @@ Build the extension
 jupyter lab build 
 ```
 
+Stop the previous instance and restart:
+```shell
+jupyter lab --debug --watch
+```
+
+
 Build wheel file for release:
 ```shell
 make release
