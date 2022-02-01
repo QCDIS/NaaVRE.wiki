@@ -1,3 +1,11 @@
+1. Create conda venv
+2. Install requirements in conda 
+3. Install nodejs dependencies
+4. Build the frontend: make build-fonrtend
+5. make build-frontend && make install-ui && make link-ui
+6. make install-backend 
+7. Restart jupyter jupyter lab --debug  
+
 # Getting started 
 
 Install Requirements: 
