@@ -4,7 +4,8 @@
 4. make build-frontend
 5. make build-frontend && make install-ui && make link-ui
 6. make install-backend 
-7. Restart jupyter jupyter lab --debug  
+7. jupyter lab build
+8. Restart jupyter jupyter lab --debug  
 
 # Getting started 
 
