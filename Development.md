@@ -46,8 +46,8 @@ make install-backend
 ```
 Build the frontend:
 ```shell
+make build-frontend
 make install-ui
-
 ```
 
 Build the extension and start a jupyterlab instance:
