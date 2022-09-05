@@ -50,19 +50,9 @@ make install-ui
 
 ```
 
-Start a jupyterlab instance:
-```shell
-jupyter lab --debug --watch
+Build the extension and start a jupyterlab instance:
 ```
-
-Build the extension 
-```
-jupyter lab build 
-```
-
-Stop the previous instance and restart:
-```shell
-jupyter lab --debug --watch
+jupyter lab build && jupyter lab --debug --watch
 ```
 
 
