@@ -24,6 +24,7 @@ conda activate jupyterlab
 Install requirements on conda:
 ```shell
 conda install jupyterlab nodejs yarn
+conda install -c conda-forge nodejs
 conda install -c conda-forge typescript 
 ```
 
@@ -39,17 +40,14 @@ git branch <BRANCH_NAME>
 git checkout <BRANCH_NAME>
 ```
 
-Go to the project folder and install nodejs dependencies :
+Go to the project folder and build the backend :
 ```shell 
-npm install @mrblenny/react-flow-chart@"^0.0.14"
-npm install @types/node --save-dev
-npm install lerna
-npm install
+make install-backend
 ```
 Build the frontend:
 ```shell
-npx lerna run build --scope @jupyter_vre/core
-npx lerna run build
+make install-ui
+
 ```
 
 Start a jupyterlab instance:
