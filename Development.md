@@ -24,8 +24,7 @@ conda activate jupyterlab
 Install requirements on conda:
 ```shell
 conda install jupyterlab nodejs yarn
-conda install -c conda-forge nodejs
-conda install -c conda-forge typescript 
+conda install -c conda-forge nodejs typescript
 ```
 
 Clone project:
